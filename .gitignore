@@ -1,0 +1,8 @@
+# SQL
+*.log
+*.bak
+*.tmp
+config.local.sql
+credentials.sql
+dump/
+backups/
